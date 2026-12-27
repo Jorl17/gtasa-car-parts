@@ -7,7 +7,7 @@ A script that builds a mod folder for GTA San Andreas. It is part of [my custom 
 ## What you need
 
 - GTA San Andreas **1.0 US** (`gta_sa.exe`). Other versions have other addresses, and Steam and Rockstar copies must be downgraded first.
-- [Mod Loader](https://github.com/thelink2012/modloader) and an ASI loader.
+- [Mod Loader](https://github.com/thelink2012/modloader) and an [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
 - Your own copy of the game: the script takes the models from `models/gta3.img`. The models belong to Rockstar Games and are not in this repository.
 - Python 3 with Pillow and NumPy.
 
