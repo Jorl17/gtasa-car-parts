@@ -8,7 +8,7 @@ This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl1
 
 - GTA San Andreas **1.0 US** (`gta_sa.exe`). If you have the Steam or the Rockstar version, downgrade it to 1.0 US first.
 - [Mod Loader](https://github.com/thelink2012/modloader).
-- Python 3 with Pillow and NumPy. A script takes the car models from your own copy of the game and adds the new parts. The models belong to Rockstar Games, so they are not in this repository.
+- [Python 3](https://www.python.org) with [Pillow](https://github.com/python-pillow/Pillow) and [NumPy](https://github.com/numpy/numpy). A script takes the car models from your own copy of the game and adds the new parts. The models belong to Rockstar Games, so they are not in this repository.
 
 ## Install
 
