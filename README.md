@@ -33,7 +33,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 **The list of parts.** `data/carmods.dat` contains the parts that TransFender sells for each car. `list.py` adds the new parts and writes a new file. The lists of all other cars stay the same.
 
-**Attachment points.** A part needs a named point in the car model, such as `ug_spoiler`, `ug_bonnet` or `ug_roof`. 13 of the cars do not have all points for their new parts. `build.py` adds the missing ones to a copy of the model. It finds the height and the angle of the car body at that place, so the part lies on the surface. The shape of the car does not change.
+**Attachment points.** A part needs a named point in the car model, such as `ug_spoiler`, `ug_bonnet` or `ug_roof`. 13 of the cars do not have all points for their new parts. `build.py` adds the missing ones to a copy of the model. There, the height and the angle of the car body are measured at that place, so that the part is on the surface. The shape of the car does not change.
 
 **The files:**
 
@@ -46,7 +46,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## Tests
 
-There is no separate test. `build.py` stops when a model has changed in any other way than by the new points. `list.py` checks that each part is sold at TransFender, that each car has the points for its parts, and that no car has lost a part. The pictures in `img` show each part on its car.
+There is no separate test. `build.py` stops when a model has changed in any other way than by the new points. `list.py` checks that each part is sold at TransFender, that each car has the points for its parts, and that no part is missing. The pictures in `img` show each part on its car.
 
 ## Licence
 
